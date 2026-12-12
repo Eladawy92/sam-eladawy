@@ -1,38 +1,33 @@
-# Cybersecurity Learning — Sam Eladawy
+# Cybersecurity Practice — Sam Eladawy
 
-A clean, honest record of my hands-on cybersecurity learning, based in Amsterdam, the Netherlands.
+The cybersecurity practice and work of Sam Eladawy, founder of [ZOLVANE](https://zolvane.com) in Amsterdam, the Netherlands.
 
-I am learning cybersecurity while building [ZOLVANE](https://zolvane.com), where cybersecurity is a named part of the work alongside websites, AI automation and e-commerce. This repository is for study notes, lab write-ups and progress — labelled as learning, never dressed up as professional security work.
+Cybersecurity is a named part of ZOLVANE alongside websites, AI automation and e-commerce — planned and checked in every project, not added as an afterthought. This repository brings that work together: reviews, hardening checklists, monitoring notes and improvement plans, with a clear scope and honest boundaries.
 
-## What I am practising
+## What we do
 
-- **Kali Linux** training in my own lab environment
-- **SOC-style analysis and monitoring** on my own sites and systems — watching logs, alerts and security plugins, and understanding what each signal actually means
-- **Basic WordPress cybersecurity**: updates, two-factor authentication, permissions, backups and safer plugin configuration
-- **Python and SQL** as a learner, for automation and for understanding data
+- **Website security reviews and hardening** — WordPress configuration, updates, two-factor authentication, permissions, backups and safer plugin configuration
+- **Monitoring and log review** — watching logs, alerts and security signals on the sites and systems we run, and acting on what they show
+- **Awareness guidance and improvement planning** — clear next steps, in plain language, prioritised by risk
+- **Kali Linux** as a working tool in our cybersecurity toolkit, with **Python and SQL** in the toolkit
 
-All practice happens on systems I own or in dummy labs built for training — never on anyone else's systems, accounts or passwords.
+Security checks are carried out on systems we own or are authorised to work on — never on anyone else's systems, accounts or passwords without authorisation.
 
-## Study in progress
+## Recorded achievement
 
-- **CompTIA A+, Network+ and Security+ candidate** — preparing; these certifications are not yet earned, and this page will say so until they are.
-- Ongoing cybersecurity coursework and hands-on labs.
+- **Play It Safe: Manage Security Risks** (Google, December 2025, as listed on my [LinkedIn profile](https://www.linkedin.com/in/sam-eladawy-technician/)) — one recorded achievement, presented as exactly that.
 
-## Completed coursework
+## Clear boundaries
 
-- **Play It Safe: Manage Security Risks** (Google, December 2025, as listed on my [LinkedIn profile](https://www.linkedin.com/in/sam-eladawy-technician/)) — one completed course, not a claim to have finished a full professional certificate.
-
-## Honest boundaries
-
-- I am a cybersecurity learner, not a penetration tester or an incident responder. Specialist testing and incidents belong with appropriately qualified professionals.
-- No tool or checklist guarantees that a site cannot be hacked, and I do not present a clean scan as "100% safe".
+- Specialist penetration testing and incident response sit outside this scope and belong with appropriately qualified professionals.
+- No tool or checklist guarantees that a site cannot be hacked, and a clean scan is never presented as "100% safe".
 - Nothing here contains client data, private code, credentials or real passwords.
 
-## What will be added here
+## What you will find here
 
-- Short notes from each study topic, in my own words
-- Lab write-ups from my own systems and dummy environments, with what I observed and what I learned
-- WordPress hardening checklists as I test them on my own sites
+- WordPress hardening checklists used on our own sites
+- Monitoring and log-review notes from the systems we run, with what was observed and what was done
+- Cybersecurity improvement plans and practical security notes, in plain language
 
 ## Connect
 
